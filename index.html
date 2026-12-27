@@ -954,7 +954,7 @@ tbody td .row-tag{font-size:10px;font-family:var(--mono);color:var(--dim)}
       <div class="about-card">
         <h4><i></i>使用提示</h4>
         <ul>
-          <li>首次打开需加载约 24 MB 模型与引擎（之后由浏览器缓存），期间画面显示「正在加载模型与推理引擎」</li>
+          <li>首次打开需下载约 13 MB（模型与引擎约 24 MB，gzip 压缩传输；之后由浏览器缓存），期间画面显示「正在加载模型与推理引擎」</li>
           <li>点左侧样例切换工件；拖阈值滑条观察检测框与判定如何变化；「对比增强」可拖动分界线对比原图与增强效果</li>
           <li>「批量复检」自动串一遍当前列表；「生成质检报告」可打印 / 另存为 PDF；记录可导出 CSV</li>
           <li>键盘 <span class="kbd">←</span> <span class="kbd">→</span> 切换工件，<span class="kbd">Esc</span> 关闭弹窗；模型加载失败时可按画面提示重试</li>
@@ -1333,7 +1333,7 @@ function renderViewer() {
   $('btnEnhance').setAttribute('aria-pressed', state.enhance ? 'true' : 'false');
   $('btnBoxes').setAttribute('aria-pressed', state.showBoxes ? 'true' : 'false');
   const ll = $('loaderLabel');
-  if (ll) ll.textContent = state.modelError ? '模型加载失败' : (INFER.ready ? 'AI 推理中 · 缺陷检测与分类' : '正在加载模型与推理引擎 · 首次约 24 MB');
+  if (ll) ll.textContent = state.modelError ? '模型加载失败' : (INFER.ready ? 'AI 推理中 · 缺陷检测与分类' : '正在加载模型与推理引擎 · 首次下载约 13 MB');
   if ($('errText')) $('errText').textContent = state.modelError || '';
 
   const steps = document.querySelectorAll('#pipeline .pstep');
@@ -1403,7 +1403,7 @@ function renderVerdict() {
     } else if (!INFER.ready) {
       $('verdictSub').textContent = '正在加载模型与引擎…';
       $('verdictCn').textContent = '初始化';
-      $('verdictMeta').textContent = '首次约 24 MB · 之后走缓存';
+      $('verdictMeta').textContent = '首次下载约 13 MB · 之后走缓存';
     } else {
       $('verdictSub').textContent = '正在本机推理当前工件…';
       $('verdictCn').textContent = '分析中';
