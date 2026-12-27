@@ -31,12 +31,18 @@
   - **弹性图片对比 image-compare**（MIT，Copyright (c) 2026 Lorenzo Cabra；adapted from Bencho）→「对比增强」拖拽分界线
 - 页面页脚与「使用说明」弹窗内已保留上述署名。
 
-## 5. 背景视觉与其他
+## 5. 字体（`vendor/fonts/`）
+
+- **IBM Plex Sans**（400 / 500 / 600）与 **IBM Plex Mono**（400 / 500），文件为拉丁字符子集 woff2：`ibm-plex-sans-400.woff2`、`ibm-plex-sans-500.woff2`、`ibm-plex-sans-600.woff2`、`ibm-plex-mono-400.woff2`、`ibm-plex-mono-500.woff2`。
+- 许可：**SIL Open Font License 1.1**（Copyright © IBM Corp.）；来源为 Fontsource 分发的 Google Fonts 子集（`@fontsource/ibm-plex-sans`、`@fontsource/ibm-plex-mono`）。
+- 中文与未覆盖字符回退到访问者设备的系统字体（PingFang SC / HarmonyOS Sans SC / Microsoft YaHei / Noto Sans SC 等）。字体随本站自托管，不产生任何第三方请求。
+
+## 6. 背景视觉与其他
 
 - 背景为内联 SVG 原创重绘的蓝灰抽象波纹（渐变、层叠曲线与等高线由页面生成），未拷贝任何外部图片或水印素材。
-- 字体使用访问者设备本地字体（系统字体栈），未加载任何外部字体文件。
 - 无统计脚本、无广告、无第三方请求。
+- 界面视觉体系（"检测台"主题）在自研基础上参考了公开的设计方法论文档 Impeccable（`pbakaus/impeccable`，Apache-2.0）中的可用性、对比度与排版检查项；未复用其任何代码或资产。
 
-## 6. 免责声明
+## 7. 免责声明
 
 本项目为学习与研究用途的 AI 质检演示应用，不是经过认证的质量检测系统。模型输出受训练数据、拍摄条件与设备性能影响，可能存在误检或漏检；任何生产、质量判定或安全相关决策请以正式质检流程与人工复核为准。
